@@ -1,0 +1,39 @@
+Native UGUI - License and Permissions
+
+Copyright (c) 2026 KalilaViolette
+
+This file is included to explain how the Native UGUI library and the included UGUIDemo source/files may be used.
+
+Summary
+- You may use this library and its example patterns in your own No Rest for the Wicked mods.
+- Credit is required.
+- Do not reupload this mod or mirror it on other sites.
+- Do not upload edited or forked versions as separate files without permission unless the distribution permissions on the mod page explicitly allow it.
+- Commercial use is not allowed.
+- Paid redistribution is not allowed.
+- Inclusion in paid mod packs, paid tools, or other paid distributions is not allowed.
+
+Allowed
+- Studying the source code for learning purposes.
+- Using the library in your own mods.
+- Reusing example patterns or portions of the code in your own projects.
+- Earning Donation Points on your own mod if your mod uses this library, provided you follow the credit and permission rules listed here and on the mod page.
+
+Required credit
+If you use Native UGUI or code derived from it, you must give clear credit to me as the original creator.
+A good example would be:
+"This mod uses Native UGUI by Kalila."
+
+Not allowed without permission
+- Reuploading this mod on other sites.
+- Mirroring this mod as-is on other sites.
+- Uploading modified, forked, or repackaged versions as separate files.
+- Porting or converting this work for other games.
+- Using this work in paid products, paid mod packs, or other commercial distributions.
+
+Important note
+The Nexus mod page permissions are the primary public permission reference for this project. If there is ever a conflict between this text file and the permissions shown on the mod page, follow the permissions listed on the mod page.
+
+If you want permission for something outside the allowed uses above, please contact me first.
+
+Thank you for respecting the work and helping support the Wicked modding community.

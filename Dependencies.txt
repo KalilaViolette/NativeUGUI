@@ -1,0 +1,96 @@
+Dependencies.txt
+
+Native UGUI / UGUIDemo rebuild reference notes
+==============================================
+
+This file lists the assembly references shown in the project setup screenshots so other modders know what they need to reference if they want to rebuild the projects.
+
+Important
+---------
+These references are environment-specific. If you rebuild the projects on your own machine, point them at your own local copies of the required assemblies from:
+- your No Rest for the Wicked install
+- your MelonLoader install
+- your generated Il2CppInterop / dummy assemblies
+- your local NativeUGUI build output when building UGUIDemo
+
+Project: NativeUGUI
+===================
+
+Source file:
+- NativeUGUI.cs
+
+Referenced assemblies:
+- Il2CppInterop.Runtime.dll -> MelonLoader\net6
+- Il2Cppmscorlib.dll -> MelonLoader\Il2CppAssemblies
+- UnityEngine.CoreModule.dll -> MelonLoader\Il2CppAssemblies
+- UnityEngine.InputLegacyModule.dll -> MelonLoader\Il2CppAssemblies
+- UnityEngine.TextRenderingModule.dll -> MelonLoader\Il2CppAssemblies
+- UnityEngine.UI.dll -> MelonLoader\Il2CppAssemblies
+- UnityEngine.UIModule.dll -> MelonLoader\Il2CppAssemblies
+
+Notes:
+- NativeUGUI is the core UI helper library.
+- It depends on Unity UI-related assemblies and the Il2Cpp interop layer.
+- It does not require the Wicked game-specific gameplay assemblies shown in the demo project screenshot.
+
+Project: UGUIDemo
+=================
+
+Source file:
+- UGUIDemo.cs
+
+Referenced assemblies:
+- Il2Cpp__forsaken.dll -> MelonLoader\Il2CppAssemblies
+- Il2CppInterop.Runtime.dll -> MelonLoader\net6
+- Il2Cppmoon.quantum.forsaken.dll -> MelonLoader\Il2CppAssemblies
+- Il2Cppmscorlib.dll -> MelonLoader\Il2CppAssemblies
+- MelonLoader.dll -> MelonLoader\net6
+- NativeUGUI.dll -> Mods\NativeUGUI
+- UnityEngine.CoreModule.dll -> MelonLoader\Il2CppAssemblies
+- UnityEngine.InputLegacyModule.dll -> MelonLoader\Il2CppAssemblies
+- UnityEngine.TextRenderingModule.dll -> MelonLoader\Il2CppAssemblies
+- UnityEngine.UI.dll -> MelonLoader\Il2CppAssemblies
+- UnityEngine.UIModule.dll -> MelonLoader\Il2CppAssemblies
+
+Notes:
+- UGUIDemo depends on the NativeUGUI project/library.
+- UGUIDemo also references MelonLoader and Wicked-specific Il2Cpp assemblies.
+- When rebuilding UGUIDemo, make sure NativeUGUI is already built and referenced correctly.
+
+
+Project: SimpleDemo
+===================
+
+Source file:
+- SimpleDemo.cs
+
+Referenced assemblies:
+- Il2CppInterop.Runtime.dll -> MelonLoader\net6
+- Il2Cppmscorlib.dll -> MelonLoader\Il2CppAssemblies
+- MelonLoader.dll -> MelonLoader\net6
+- NativeUGUI.dll -> Mods\NativeUGUI
+- UnityEngine.CoreModule.dll -> MelonLoader\Il2CppAssemblies
+- UnityEngine.InputLegacyModule.dll -> MelonLoader\Il2CppAssemblies
+- UnityEngine.TextRenderingModule.dll -> MelonLoader\Il2CppAssemblies
+- UnityEngine.UI.dll -> MelonLoader\Il2CppAssemblies
+- UnityEngine.UIModule.dll -> MelonLoader\Il2CppAssemblies
+
+Notes:
+- SimpleDemo is the smallest example project and is meant as a beginner-friendly starting point.
+- It depends on MelonLoader, NativeUGUI, and the Unity UI-related assemblies only.
+- Unlike UGUIDemo, it does not require Wicked-specific gameplay assemblies.
+
+Recommended build order
+=======================
+
+1. Build NativeUGUI
+2. Reference the NativeUGUI output in UGUIDemo
+3. Build UGUIDemo
+
+Practical setup notes
+=====================
+
+- Keep all UnityEngine and Il2Cpp references from the same game/modding environment version.
+- Do not mix assemblies from different game versions if you can avoid it.
+- If the game updates, you may need to regenerate or refresh your Il2Cpp assemblies before rebuilding.
+- If you are sharing source with other modders, it is usually best to include this file alongside the source files so they can recreate the reference setup more easily.
